@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+pandas
+numpy
+prophet
+statsmodels
+scikit-learn
+python-multipart
+google-genai
+python-dotenv
+joblib
+pyarrow
